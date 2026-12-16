@@ -1,34 +1,9 @@
-# Ray Marching SDF Playground
+# Ray Marching
 
-Interactive WebGL 2 ray marching playground with 8 signed distance field scenes rendered entirely from math — no meshes, no textures, pure fragment shader computation.
+Eight live WebGL 2 scenes built from signed distance fields. The renderer uses a rose and plum palette with adjustable glow, soft shadows and ambient occlusion.
 
-## Scenes
+Drag to orbit. Scroll or pinch to zoom. The preset picker also accepts the number keys 1 through 8. Space pauses the animation, H opens the controls, P saves the current frame and Escape returns from full view.
 
-- **Mandelbulb** — Animated fractal power geometry
-- **Infinite Corridor** — Repeating architectural flythrough
-- **Organic Blobs** — Smooth union metaballs
-- **Crystal Lattice** — Infinite repetition with animated nodes
-- **Twisted Torus** — Domain-warped torus with orbiting spheres
-- **Menger Sponge** — Recursive boolean subtraction fractal
-- **Alien Terrain** — FBM noise heightfield with floating orbs
-- **Gyroid Surface** — Triply periodic minimal surface
+The static page uses index.html, ray.js, style.css and the shared controls and fonts in site. Open index.html in a WebGL 2 browser. No build step is required.
 
-## Features
-
-- WebGL 2 fragment shader ray marcher
-- Soft shadows with adjustable softness
-- Ambient occlusion
-- Glow/volumetric light accumulation
-- FunForrest color palette (gold/orange/dark brown)
-- Interactive orbit camera (drag to rotate, scroll to zoom)
-- Touch/pinch support for mobile
-- PNG screenshot export
-- Keyboard shortcuts (1-8 scenes, H panel, P screenshot, Space pause)
-
-## Tech
-
-Single HTML file. WebGL 2 GLSL fragment shaders. No dependencies.
-
-## Author
-
-Ian Handy — [ianhandy.com](https://ianhandy.com)
+[Ian Handy](https://www.ianhandy.com/)
